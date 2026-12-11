@@ -66,7 +66,7 @@ Round 1-2 diagnosis: State H6 (bloat, 4+ jokes per line) and H4 (the last clause
   `Restart Required to Install Updates: We've held this since Tuesday, saving it for the moment you finally opened the spreadsheet you've dodged for 3 weeks, unsaved. [Restart Now] [Restart Now]`
 - **F1 (S1 revised, chosen so far, 163 chars)** — the last button now admits the "later" option is a lie.
   `Restart Required to Install Updates: You snoozed us 47 times, so we waited until you were 99% through an unsaved 9,000-word essay. [Restart Now] [Later (Nice Try)]`
-- **FINAL (F1 body + identical buttons, 153 chars)** — chosen after two pairwise mock-judge rounds (judge brief copied from RULES.txt; both orders per pair). Round A: F1 beat S2, S3, S4. Round B (same body, five endings): `[Restart Now] [Restart Now]` 2.9, `[Later (Disabled: You Know Why)]` 2.4, `[Snooze (47/47 Used)]` 2.1, `[Later (Nice Try)]` 1.4, `[Remind Me Never]` 1.2. Known weak point: the fake-choice gag is familiar.
+- **FINAL (F1 body + identical buttons, 158 chars)** — chosen after two pairwise mock-judge rounds (judge brief copied from RULES.txt; both orders per pair). Round A: F1 beat S2, S3, S4. Round B (same body, five endings): `[Restart Now] [Restart Now]` 2.9, `[Later (Disabled: You Know Why)]` 2.4, `[Snooze (47/47 Used)]` 2.1, `[Later (Nice Try)]` 1.4, `[Remind Me Never]` 1.2. Known weak point: the fake-choice gag is familiar.
   `Restart Required to Install Updates: You snoozed us 47 times, so we waited until you were 99% through an unsaved 9,000-word essay. [Restart Now] [Restart Now]`
 - **S4 (no buttons, teacher voice)**
   `Restart Required to Install Updates: We've watched you not save for 3 hours and, frankly, this is the only way you'll learn. Restarting in 10 seconds.`
