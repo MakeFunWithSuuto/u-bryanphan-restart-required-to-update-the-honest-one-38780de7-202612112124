@@ -73,3 +73,10 @@ Round 1-2 diagnosis: State H6 (bloat, 4+ jokes per line) and H4 (the last clause
 - **S3 (Telemetry deadpan, no 40-tab cliche)**
   `Restart Required to Install Updates: Telemetry shows 3 hours of unsaved work and a client on screen-share, which is why we chose now. [Restart Now] [Restart in 5 Minutes, Not Optional]`
 
+
+## Round 4 (second mock-judge pass, 8 lines round-robin, both orders, two judge models)
+
+The judge brief was copied from RULES.txt. Average win share across a Claude sonnet and a Claude haiku judge: H (below) 0.68, G (bank form) 0.63, FH 0.54, snooze-ledger line 0.51, H2 0.51, F 0.44. H beat the snooze-ledger line under both judges, so it replaces it.
+
+- **H (chosen, 195 chars)** — one scene, a concrete draft, and a clause that shows the update was waiting for it.
+  `Restart Required to Install Updates: We waited 38 days, then you typed 'Dear Mr. Patel, as per my previous email' and we knew this was the moment. Restarting in 00:10. [Restart Now] [Restart Now]`

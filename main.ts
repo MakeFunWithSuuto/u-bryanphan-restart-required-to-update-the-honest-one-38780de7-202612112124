@@ -4,7 +4,7 @@ import { join } from "node:path";
 const MAX_CHARS = 199;
 
 const ENTRY =
-  "Restart Required to Install Updates: You snoozed us 47 times, so we waited until you were 99% through an unsaved 9,000-word essay. [Restart Now] [Restart Now]";
+  "Restart Required to Install Updates: We waited 38 days, then you typed 'Dear Mr. Patel, as per my previous email' and we knew this was the moment. Restarting in 00:10. [Restart Now] [Restart Now]";
 
 function main(): void {
   if (ENTRY.includes("\n") || ENTRY.includes("\r")) {
